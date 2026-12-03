@@ -647,5 +647,218 @@
   "title": "Where your phone should be while you work, ranked",
   "caption": "Where should your phone be while you work? Ranked 📱 Where's yours right now? Save this. Full system: Search 'The Focus Blueprint' on Whop #howtofocus #focustips #phoneaddiction #adhd #deepwork",
   "first_comment": "Rule #1 and the rest of the system are in The Focus Blueprint 👉 whop.com/johnny-digital/the-focus-blueprint-3d"
+ },
+ {
+  "id": 22,
+  "style": "test",
+  "label": "FOCUS TEST #4",
+  "cover": [
+   "FINAL BOSS:",
+   "find the F",
+   "in 10 seconds"
+  ],
+  "accent": "F",
+  "grid": {
+   "base": "E",
+   "odd": "F",
+   "rows": 13,
+   "cols": 9,
+   "pos": [
+    10,
+    6
+   ]
+  },
+  "lines": [
+   "Focus test, part four. The final boss.",
+   "One F is hiding between the E's. You have ten seconds.",
+   {
+    "pause": 10,
+    "countdown": true
+   },
+   {
+    "t": "Right here. Did you find it?",
+    "reveal": true
+   },
+   "Comment your time. Send this to a friend and see who's faster."
+  ],
+  "title": "Focus test part 4: find the F (final boss)",
+  "caption": "Focus test part 4: the final boss 🔍 Can you find the F in 10 seconds? Comment your time 👇 Send it to a friend and compare. #focustest #brainteaser #attentionspan #adhd #howtofocus",
+  "first_comment": "Comment your time 👇 New focus series starts next week, follow so you don't miss it"
+ },
+ {
+  "id": 23,
+  "style": "dialogue",
+  "label": "ME vs MY BRAIN",
+  "cover": [
+   "Me vs my brain",
+   "at 1 AM"
+  ],
+  "accent": "1 AM",
+  "lines": [
+   {
+    "t": "Okay. Lights off. Time to sleep.",
+    "who": "me"
+   },
+   {
+    "t": "Quick reminder: you never replied to that email.",
+    "who": "brain"
+   },
+   {
+    "t": "I'll do it tomorrow.",
+    "who": "me"
+   },
+   {
+    "t": "Also, the report is due Friday. And you forgot to buy milk.",
+    "who": "brain"
+   },
+   {
+    "t": "Why are you telling me this now?",
+    "who": "me"
+   },
+   {
+    "t": "Because you might forget. So I'll keep repeating it. All night.",
+    "who": "brain"
+   },
+   {
+    "t": "Fine. I'm writing it all down. Email, report, milk. It's on paper now.",
+    "who": "me"
+   },
+   {
+    "t": "Oh. Then I can stop. Goodnight.",
+    "who": "brain"
+   },
+   {
+    "t": "Your brain repeats what it's afraid you'll forget. Write it down and it can let go.",
+    "who": "narrator"
+   },
+   {
+    "t": "Send this to someone who overthinks at night.",
+    "who": "narrator"
+   }
+  ],
+  "title": "Me vs my brain at 1 AM",
+  "caption": "Me vs my brain at 1 AM 🌙 The fix: write tomorrow's tasks down before bed, so your brain stops repeating them. Send this to someone who overthinks at night. #overthinking #howtofocus #adhd #relatable #stopprocrastinating",
+  "first_comment": "Comment 1 if your brain does this every night 👇 Follow for the next me vs my brain"
+ },
+ {
+  "id": 24,
+  "style": "notes",
+  "label": "NOTES",
+  "cover": [
+   "Too many tasks?",
+   "Sort them into",
+   "3 lists"
+  ],
+  "accent": "3 lists",
+  "heading": "today / later / never",
+  "lines": [
+   "The Today, Later, Never method.",
+   "Write every task on one page. Everything.",
+   "Today: only the three that truly matter today. Work on these, and only these.",
+   "Later: things that matter, but not today.",
+   "Never: drop it, delegate it, or admit you won't do it.",
+   "Why it works: a short list is easier to start than a long one.",
+   "Save this. Full system: search The Focus Blueprint on Whop."
+  ],
+  "title": "The Today / Later / Never method",
+  "caption": "Too many tasks? Sort them into Today, Later, Never 📝 Then only look at Today. Save this for your next overwhelmed morning. Full system: Search 'The Focus Blueprint' on Whop #howtofocus #todolist #adhd #stopprocrastinating #productivity",
+  "first_comment": "The full step-by-step system is in The Focus Blueprint 👉 whop.com/johnny-digital/the-focus-blueprint-3d"
+ },
+ {
+  "id": 25,
+  "style": "quiz",
+  "label": "FOCUS QUIZ #3",
+  "cover": [
+   "Focus quiz part 3.",
+   "Can you get",
+   "3/3?"
+  ],
+  "accent": "3/3?",
+  "lines": [
+   "Focus quiz, part three. Three questions. Keep score.",
+   {
+    "t": "Question one. When you multitask, your brain does two focused tasks at the same time. True or false?",
+    "q": "Your brain does two focused tasks at the same time."
+   },
+   {
+    "pause": 3,
+    "countdown": true
+   },
+   {
+    "t": "False. It switches back and forth, and every switch costs you a little time.",
+    "reveal": "FALSE"
+   },
+   {
+    "t": "Question two. Having your phone on the desk can affect your focus, even when it's face down. True or false?",
+    "q": "A face-down phone on your desk can still hurt focus."
+   },
+   {
+    "pause": 3,
+    "countdown": true
+   },
+   {
+    "t": "True. In one study, people scored lower on attention tasks with their phone on the desk than in another room.",
+    "reveal": "TRUE"
+   },
+   {
+    "t": "Question three. Writing a to-do list before bed can help you fall asleep faster. True or false?",
+    "q": "A to-do list before bed can help you fall asleep faster."
+   },
+   {
+    "pause": 3,
+    "countdown": true
+   },
+   {
+    "t": "True. In one study, people who wrote tomorrow's to-do list fell asleep faster.",
+    "reveal": "TRUE"
+   },
+   "How many did you get? Comment your score out of three."
+  ],
+  "title": "Focus quiz part 3: can you get 3/3?",
+  "caption": "Focus quiz part 3 🧠 #2 surprises most people. Comment your score /3 👇 #focusquiz #howtofocus #attentionspan #adhd #studytips",
+  "first_comment": "Be honest, what was your score? 👇 Follow for part 4"
+ },
+ {
+  "id": 26,
+  "style": "countdown",
+  "label": "RANKED",
+  "cover": [
+   "Study timers,",
+   "ranked from",
+   "worst to best"
+  ],
+  "accent": "best",
+  "lines": [
+   "Study timers, ranked from worst to best.",
+   {
+    "t": "Number five. No timer at all. Three hours later, you've done twenty minutes.",
+    "rank": 5,
+    "rule": "No timer"
+   },
+   {
+    "t": "Number four. The timer on your phone. One check becomes thirty minutes of scrolling.",
+    "rank": 4,
+    "rule": "Phone timer"
+   },
+   {
+    "t": "Number three. Ninety minutes straight. Great when it works, brutal to start.",
+    "rank": 3,
+    "rule": "90 min marathon"
+   },
+   {
+    "t": "Number two. Twenty-five on, five off. Short enough to start.",
+    "rank": 2,
+    "rule": "25 on / 5 off"
+   },
+   {
+    "t": "And number one. Twenty-five, five, twenty-five. Two focused blocks, then a real break. You stop before your focus runs out.",
+    "rank": 1,
+    "rule": "25 / 5 / 25"
+   },
+   "It's one of the methods in The Focus Blueprint. Search The Focus Blueprint on Whop."
+  ],
+  "title": "Study timers, ranked from worst to best",
+  "caption": "Study timers, ranked ⏱️ Which one do you use? Comment the number 👇 Save this for your next study session. Full system: Search 'The Focus Blueprint' on Whop #studytips #howtofocus #pomodoro #adhd #deepwork",
+  "first_comment": "The 25/5/25 method and the full system are in The Focus Blueprint 👉 whop.com/johnny-digital/the-focus-blueprint-3d"
  }
 ]

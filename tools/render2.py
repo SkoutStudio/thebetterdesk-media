@@ -109,12 +109,12 @@ def scene_dialogue(s, tl, ch, t, dur, bg, cover=False):
     for it in shown:
         who = it["who"]
         if who == "narrator":
-            bubbles.append((who, [it["text"]], it)); continue
+            bubbles.append((who, [" ".join(l) for l in wrap_words(d, it["text"].split(), font(BOLD, 58), 900)], it)); continue
         bubbles.append((who, [" ".join(l) for l in wrap_words(d, it["text"].split(), f, 640)], it))
     # layout from bottom up
     y = 1560; placed = []
     for who, lines, it in reversed(bubbles):
-        h = 70 + 64 * len(lines) + (50 if who != "narrator" else 0)
+        h = (10 + 72 * len(lines)) if who == "narrator" else (120 + 64 * len(lines))
         y -= h + 30
         placed.append((y, h, who, lines, it))
         if y < 420: break
@@ -124,8 +124,8 @@ def scene_dialogue(s, tl, ch, t, dur, bg, cover=False):
         dy = int(40 * (1 - k))
         if who == "narrator":
             fn = font(BOLD, 58)
-            for i, ln in enumerate(wrap_words(d, lines[0].split(), fn, 900)):
-                d.text((W / 2, y0 + 40 + i * 72 + dy), " ".join(ln), font=fn, fill=YELLOW, anchor="mm")
+            for i, ln in enumerate(lines):
+                d.text((W / 2, y0 + 40 + i * 72 + dy), ln, font=fn, fill=YELLOW, anchor="mm")
             continue
         wmax = max(d.textlength(l, font=f) for l in lines) + 80
         if who == "brain":
