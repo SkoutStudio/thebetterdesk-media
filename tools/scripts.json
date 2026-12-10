@@ -860,5 +860,217 @@
   "title": "Study timers, ranked from worst to best",
   "caption": "Study timers, ranked ⏱️ Which one do you use? Comment the number 👇 Save this for your next study session. Full system: Search 'The Focus Blueprint' on Whop #studytips #howtofocus #pomodoro #adhd #deepwork",
   "first_comment": "The 25/5/25 method and the full system are in The Focus Blueprint 👉 whop.com/johnny-digital/the-focus-blueprint-3d"
+ },
+ {
+  "id": 27,
+  "style": "test",
+  "label": "FOCUS TEST S2 #1",
+  "cover": [
+   "NEW SERIES:",
+   "find the d",
+   "in 10 seconds"
+  ],
+  "accent": "d",
+  "grid": {
+   "base": "b",
+   "odd": "d",
+   "rows": 13,
+   "cols": 9,
+   "pos": [
+    8,
+    2
+   ]
+  },
+  "lines": [
+   "New focus test series, part one. Find the letter d.",
+   "One d is hiding between the b's. Ten seconds. Go.",
+   {
+    "pause": 10,
+    "countdown": true
+   },
+   {
+    "t": "Right here. Did you find it?",
+    "reveal": true
+   },
+   "Comment your time. Part two is harder, so follow to get it."
+  ],
+  "title": "Focus test season 2, part 1: find the d",
+  "caption": "New focus test series 🔍 Part 1: find the d in 10 seconds. Comment your time 👇 Send it to a friend and compare. Follow for part 2, it's harder. #focustest #brainteaser #attentionspan #adhd #howtofocus",
+  "first_comment": "Part 2 is harder. Follow so you don't miss it 👀 What was your time?"
+ },
+ {
+  "id": 28,
+  "style": "dialogue",
+  "label": "ME vs MY BRAIN",
+  "cover": [
+   "Me vs my brain",
+   "on Sunday night"
+  ],
+  "accent": "Sunday",
+  "lines": [
+   {
+    "t": "Okay. Relaxing Sunday evening. Just me and my show.",
+    "who": "me"
+   },
+   {
+    "t": "Fun fact: tomorrow is Monday.",
+    "who": "brain"
+   },
+   {
+    "t": "I know. One more episode.",
+    "who": "me"
+   },
+   {
+    "t": "You have fourteen things to do this week. Want me to list them? All at once?",
+    "who": "brain"
+   },
+   {
+    "t": "Please don't.",
+    "who": "me"
+   },
+   {
+    "t": "Starting with the one you've avoided since Tuesday.",
+    "who": "brain"
+   },
+   {
+    "t": "Fine. I'm picking ONE task for Monday morning. Just one. Written down.",
+    "who": "me"
+   },
+   {
+    "t": "Oh. That actually feels lighter.",
+    "who": "brain"
+   },
+   {
+    "t": "A vague week feels huge. One clear first task makes Monday easier to start.",
+    "who": "narrator"
+   },
+   {
+    "t": "Send this to someone with the Sunday scaries.",
+    "who": "narrator"
+   }
+  ],
+  "title": "Me vs my brain on Sunday night",
+  "caption": "Me vs my brain on Sunday night 😩 The fix: write down ONE task for Monday morning. Send this to someone with the Sunday scaries. #sundayscaries #howtofocus #adhd #relatable #stopprocrastinating",
+  "first_comment": "Comment 1 if your brain does this every Sunday 👇 Follow for the next me vs my brain"
+ },
+ {
+  "id": 29,
+  "style": "notes",
+  "label": "NOTES",
+  "cover": [
+   "The 3-minute",
+   "shutdown ritual"
+  ],
+  "accent": "shutdown",
+  "heading": "end of the day",
+  "lines": [
+   "The three-minute shutdown ritual.",
+   "Write down what you finished today. Even small things.",
+   "Write down everything still open, so it's out of your head.",
+   "Pick tomorrow's first task and put it at the top.",
+   "Close every tab. Clear the desk. Done for today.",
+   "Why it works: unfinished tasks keep nagging you. A written plan lets your brain switch off.",
+   "Save this. Full system: search The Focus Blueprint on Whop."
+  ],
+  "title": "The 3-minute shutdown ritual",
+  "caption": "The 3-minute shutdown ritual 📝 Do this at the end of every work or study day so your brain can actually switch off. Save this for tonight. Full system: Search 'The Focus Blueprint' on Whop #howtofocus #worklifebalance #adhd #productivity #planning",
+  "first_comment": "The full plan-tomorrow-tonight system is in The Focus Blueprint 👉 whop.com/johnny-digital/the-focus-blueprint-3d"
+ },
+ {
+  "id": 30,
+  "style": "quiz",
+  "label": "FOCUS QUIZ #4",
+  "cover": [
+   "Focus quiz part 4.",
+   "Can you get",
+   "3/3?"
+  ],
+  "accent": "3/3?",
+  "lines": [
+   "Focus quiz, part four. Three questions. Keep score.",
+   {
+    "t": "Question one. Humans now have a shorter attention span than a goldfish. True or false?",
+    "q": "Humans now have a shorter attention span than a goldfish."
+   },
+   {
+    "pause": 3,
+    "countdown": true
+   },
+   {
+    "t": "False. That goldfish claim spread everywhere, but there's no solid research behind it.",
+    "reveal": "FALSE"
+   },
+   {
+    "t": "Question two. A short walk can help you come up with more creative ideas. True or false?",
+    "q": "A short walk can help you have more creative ideas."
+   },
+   {
+    "pause": 3,
+    "countdown": true
+   },
+   {
+    "t": "True. In Stanford experiments, people came up with more creative ideas while walking than sitting.",
+    "reveal": "TRUE"
+   },
+   {
+    "t": "Question three. Sleeping after you study helps you remember what you learned. True or false?",
+    "q": "Sleep after studying helps you remember it."
+   },
+   {
+    "pause": 3,
+    "countdown": true
+   },
+   {
+    "t": "True. Sleep helps your brain store new memories. All-nighters work against you.",
+    "reveal": "TRUE"
+   },
+   "How many did you get? Comment your score out of three."
+  ],
+  "title": "Focus quiz part 4: can you get 3/3?",
+  "caption": "Focus quiz part 4 🧠 #1 fools almost everyone. Comment your score /3 👇 Send it to a friend and compare. #focusquiz #howtofocus #attentionspan #adhd #studytips",
+  "first_comment": "Be honest, what was your score? 👇 Follow for part 5"
+ },
+ {
+  "id": 31,
+  "style": "countdown",
+  "label": "RANKED",
+  "cover": [
+   "Study spots,",
+   "ranked from",
+   "worst to best"
+  ],
+  "accent": "best",
+  "lines": [
+   "Study spots, ranked from worst to best.",
+   {
+    "t": "Number five. Your bed. Your brain links it with sleep. Ten minutes in, you're horizontal.",
+    "rank": 5,
+    "rule": "Your bed"
+   },
+   {
+    "t": "Number four. The couch with the TV on. Just one episode in the background. Sure.",
+    "rank": 4,
+    "rule": "Couch + TV"
+   },
+   {
+    "t": "Number three. A busy café. Some people love the buzz. Others hear every conversation.",
+    "rank": 3,
+    "rule": "Busy café"
+   },
+   {
+    "t": "Number two. The library. Quiet, and everyone around you is working too.",
+    "rank": 2,
+    "rule": "Library"
+   },
+   {
+    "t": "And number one. The same desk, every day, phone in another room. Your brain learns: this place means work.",
+    "rank": 1,
+    "rule": "Same desk daily"
+   },
+   "Where do you study? Comment the number. Follow for more."
+  ],
+  "title": "Study spots, ranked from worst to best",
+  "caption": "Study spots, ranked 📚 Where do you study? Comment the number 👇 Send this to your study buddy. #studytips #howtofocus #studywithme #adhd #stopprocrastinating",
+  "first_comment": "Comment your number 👇 Follow for daily focus tips"
  }
 ]
