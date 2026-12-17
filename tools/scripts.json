@@ -1072,5 +1072,219 @@
   "title": "Study spots, ranked from worst to best",
   "caption": "Study spots, ranked 📚 Where do you study? Comment the number 👇 Send this to your study buddy. #studytips #howtofocus #studywithme #adhd #stopprocrastinating",
   "first_comment": "Comment your number 👇 Follow for daily focus tips"
+ },
+ {
+  "id": 32,
+  "style": "test",
+  "label": "FOCUS TEST S2 #2",
+  "cover": [
+   "Part 2: find",
+   "the 6",
+   "in 10 seconds"
+  ],
+  "accent": "6",
+  "grid": {
+   "base": "9",
+   "odd": "6",
+   "rows": 14,
+   "cols": 10,
+   "pos": [
+    4,
+    7
+   ]
+  },
+  "lines": [
+   "Focus test, part two. This one is harder.",
+   "One six is hiding between the nines. Ten seconds. Go.",
+   {
+    "pause": 10,
+    "countdown": true
+   },
+   {
+    "t": "Right here. Did you find it?",
+    "reveal": true
+   },
+   "Comment your time. Part three is coming, so follow to get it."
+  ],
+  "title": "Focus test season 2, part 2: find the 6",
+  "caption": "Focus test part 2 🔍 Can you find the 6 in 10 seconds? Comment your time 👇 Send it to a friend and see who's faster. Follow for part 3. #focustest #brainteaser #attentionspan #adhd #howtofocus",
+  "first_comment": "What was your time? 👇 Follow so you don't miss part 3 👀"
+ },
+ {
+  "id": 33,
+  "style": "notes",
+  "label": "NOTES",
+  "cover": [
+   "The 55-minute",
+   "study plan"
+  ],
+  "accent": "55-minute",
+  "heading": "55-minute study plan",
+  "lines": [
+   "The fifty-five minute study plan.",
+   "Write down one small task.",
+   "Put your phone in another room.",
+   "25 minutes: only that task.",
+   "5 minutes: move, no scrolling.",
+   "25 minutes: close the book and test yourself on it.",
+   "Why it works: you can see the end, so starting feels easier.",
+   "Save this. Full system: search The Focus Blueprint on Whop."
+  ],
+  "title": "The 55-minute study plan",
+  "caption": "How to study for 55 minutes and actually remember it 📝 25 min work, 5 min break, 25 min testing yourself. Save this for your next study session. Full system: Search 'The Focus Blueprint' on Whop #howtostudy #studytips #howtofocus #adhd #studymotivation",
+  "first_comment": "The 25/5/25 method and the full system are in The Focus Blueprint 👉 whop.com/johnny-digital/the-focus-blueprint-3d"
+ },
+ {
+  "id": 34,
+  "style": "dialogue",
+  "label": "ME vs MY BRAIN",
+  "cover": [
+   "Me vs my brain",
+   "the night before",
+   "an exam"
+  ],
+  "accent": "exam",
+  "lines": [
+   {
+    "t": "The exam is tomorrow. Time to study.",
+    "who": "me"
+   },
+   {
+    "t": "Great. Let's clean the whole room first.",
+    "who": "brain"
+   },
+   {
+    "t": "No. We're studying.",
+    "who": "me"
+   },
+   {
+    "t": "Fine. Then we reread all 200 pages. Until 4 AM.",
+    "who": "brain"
+   },
+   {
+    "t": "That's not studying. That's panicking.",
+    "who": "me"
+   },
+   {
+    "t": "So what do we do?",
+    "who": "brain"
+   },
+   {
+    "t": "Practice questions. Fix what we get wrong. Then sleep.",
+    "who": "me"
+   },
+   {
+    "t": "Oh right. Saving it all while we sleep is my job.",
+    "who": "brain"
+   },
+   {
+    "t": "Test yourself, then sleep. It beats rereading all night.",
+    "who": "narrator"
+   },
+   {
+    "t": "Send this to someone with an exam coming up.",
+    "who": "narrator"
+   }
+  ],
+  "title": "Me vs my brain the night before an exam",
+  "caption": "Me vs my brain the night before an exam 😅 The fix: practice questions, fix your mistakes, then sleep. Send this to someone with an exam coming up. #examseason #studytips #howtostudy #adhd #relatable",
+  "first_comment": "Comment 1 if your brain wants to clean the room first 👇 Follow for the next me vs my brain"
+ },
+ {
+  "id": 35,
+  "style": "countdown",
+  "label": "RANKED",
+  "cover": [
+   "Ways to plan your",
+   "study day, ranked",
+   "worst to best"
+  ],
+  "accent": "best",
+  "lines": [
+   "Ways to plan your study day, ranked from worst to best.",
+   {
+    "t": "Number five. In your head. You forget half of it, and stress about the rest.",
+    "rank": 5,
+    "rule": "In your head"
+   },
+   {
+    "t": "Number four. The forty-item to-do list. You look at it once, then avoid it.",
+    "rank": 4,
+    "rule": "40-item to-do list"
+   },
+   {
+    "t": "Number three. Every minute planned. One delay, and the whole day falls apart.",
+    "rank": 3,
+    "rule": "Every minute planned"
+   },
+   {
+    "t": "Number two. Three tasks, written in the morning. Short enough to finish.",
+    "rank": 2,
+    "rule": "3 tasks, that morning"
+   },
+   {
+    "t": "And number one. Three tasks, written the night before. You wake up and just start.",
+    "rank": 1,
+    "rule": "3 tasks, night before"
+   },
+   "The full method is in The Focus Blueprint. Search The Focus Blueprint on Whop."
+  ],
+  "title": "Ways to plan your study day, ranked",
+  "caption": "Ways to plan your study day, ranked 🗒️ Which one do you use? Comment the number 👇 Save this and try #1 tonight. Full system: Search 'The Focus Blueprint' on Whop #studytips #howtofocus #studyplanner #adhd #stopprocrastinating",
+  "first_comment": "Plan tomorrow tonight: the full method is in The Focus Blueprint 👉 whop.com/johnny-digital/the-focus-blueprint-3d"
+ },
+ {
+  "id": 36,
+  "style": "quiz",
+  "label": "FOCUS QUIZ #5",
+  "cover": [
+   "Study quiz:",
+   "can you get",
+   "3/3?"
+  ],
+  "accent": "3/3",
+  "lines": [
+   "Focus quiz, part five. Study edition. Keep score.",
+   {
+    "t": "Question one. Rereading your notes is the best way to remember them. True or false?",
+    "q": "Rereading your notes is the best way to remember them."
+   },
+   {
+    "pause": 3,
+    "countdown": true
+   },
+   {
+    "t": "False. In studies, testing yourself beat rereading when the exam was days later.",
+    "reveal": "FALSE"
+   },
+   {
+    "t": "Question two. You learn more when you study in your own learning style. True or false?",
+    "q": "You learn more when you study in your own learning style."
+   },
+   {
+    "pause": 3,
+    "countdown": true
+   },
+   {
+    "t": "False. When researchers reviewed the studies, they found no good evidence for it.",
+    "reveal": "FALSE"
+   },
+   {
+    "t": "Question three. Explaining a topic to someone else helps you learn it. True or false?",
+    "q": "Explaining a topic to someone else helps you learn it."
+   },
+   {
+    "pause": 3,
+    "countdown": true
+   },
+   {
+    "t": "True. Putting it in your own words shows you what you don't know yet.",
+    "reveal": "TRUE"
+   },
+   "How many did you get? Comment your score out of three."
+  ],
+  "title": "Focus quiz part 5: the study edition",
+  "caption": "Focus quiz part 5: study edition 🧠 Did you believe #2? Comment your score /3 👇 Send it to your study buddy and compare. #focusquiz #studytips #howtostudy #adhd #howtofocus",
+  "first_comment": "Be honest, what was your score? 👇 Follow for part 6"
  }
 ]

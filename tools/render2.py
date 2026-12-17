@@ -94,7 +94,7 @@ def scene_test(s, tl, ch, t, dur, bg, cover=False):
         k = ease((t - rev["start"]) / 0.35); rad = cell * (0.9 + 1.5 * (1 - k))
         d.ellipse([cx - rad, cy - rad, cx + rad, cy + rad], outline=RED, width=12)
     if not (pause["start"] <= t < pause["end"]):
-        karaoke(img, ch, t, y_center=1700, size=62)
+        karaoke(img, ch, t, y_center=470, size=62)  # above the grid: TikTok's caption UI covers the bottom
     return img
 
 # ---------------- DIALOGUE: me vs my brain ----------------

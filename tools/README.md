@@ -19,3 +19,6 @@ Same workspace as above. Add `"style"` to a scripts.json entry, then `python3 ma
 - `countdown` — ranked list #5→#1: items `{"t":…, "rank": n, "rule": short label}`. Good for soft-sell of The Focus Blueprint methods.
 - no style → classic captions video (render.py).
 Draft examples of every style: tools/draft_posts.json.
+
+## Known limits
+- Metricool stopped publishing after 20 posts in Nov 2026 ("You have reached your Metricool account limit": 16 TikTok + 4 YouTube published, 10 TikTok posts Nov 18-28 failed). The count includes the YouTube posts of the same brand. Before scheduling, run getScheduledPosts over the PAST month too and check for status ERROR.
