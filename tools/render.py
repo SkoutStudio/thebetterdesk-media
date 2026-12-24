@@ -131,8 +131,9 @@ def make_cover(s, bg):
             x += d.textlength(w + " ", font=f)
         y += 150
     f3 = font(SEMI, 40)
-    d.rounded_rectangle([270, 1180, 810, 1250], radius=14, outline=(255, 255, 255), width=3)
-    d.text((W / 2, 1215), "THE FOCUS BLUEPRINT", font=f3, fill=WHITE, anchor="mm")
+    py = max(1180, y + 40)  # keep the badge below a 3-line cover
+    d.rounded_rectangle([270, py, 810, py + 70], radius=14, outline=(255, 255, 255), width=3)
+    d.text((W / 2, py + 35), "THE FOCUS BLUEPRINT", font=f3, fill=WHITE, anchor="mm")
     return img.convert("RGB")
 
 def render(sid):

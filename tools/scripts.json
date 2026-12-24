@@ -1286,5 +1286,242 @@
   "title": "Focus quiz part 5: the study edition",
   "caption": "Focus quiz part 5: study edition 🧠 Did you believe #2? Comment your score /3 👇 Send it to your study buddy and compare. #focusquiz #studytips #howtostudy #adhd #howtofocus",
   "first_comment": "Be honest, what was your score? 👇 Follow for part 6"
+ },
+ {
+  "id": 37,
+  "style": "test",
+  "label": "FOCUS TEST S2 #3",
+  "cover": [
+   "Part 3: find",
+   "the q",
+   "in 10 seconds"
+  ],
+  "accent": "q",
+  "grid": {
+   "base": "p",
+   "odd": "q",
+   "rows": 14,
+   "cols": 10,
+   "pos": [
+    10,
+    2
+   ]
+  },
+  "lines": [
+   "Focus test, part three. Mirror letters this time.",
+   "One q is hiding between the p's. Ten seconds. Go.",
+   {
+    "pause": 10,
+    "countdown": true
+   },
+   {
+    "t": "Right here. Did you find it?",
+    "reveal": true
+   },
+   "Comment your time. Part four is the hardest, so follow to get it."
+  ],
+  "title": "Focus test season 2, part 3: find the q",
+  "caption": "Focus test part 3 🔍 Can you find the q in 10 seconds? Comment your time 👇 Send it to a friend and see who's faster. Follow for part 4. #focustest #brainteaser #attentionspan #adhd #howtofocus",
+  "first_comment": "What was your time? 👇 Part 4 is the hardest. Follow so you don't miss it 👀"
+ },
+ {
+  "id": 38,
+  "style": "dialogue",
+  "label": "ME vs MY BRAIN",
+  "cover": [
+   "Me vs my brain",
+   "during the",
+   "holiday break"
+  ],
+  "accent": "holiday",
+  "lines": [
+   {
+    "t": "Two weeks off. I'll study a little every day.",
+    "who": "me"
+   },
+   {
+    "t": "Day one? It's the holidays. Rest.",
+    "who": "brain"
+   },
+   {
+    "t": "Okay. Tomorrow then.",
+    "who": "me"
+   },
+   {
+    "t": "Tomorrow there are leftovers. And a movie.",
+    "who": "brain"
+   },
+   {
+    "t": "Wait. There are three days left.",
+    "who": "me"
+   },
+   {
+    "t": "Perfect. Let's panic and do it all at once.",
+    "who": "brain"
+   },
+   {
+    "t": "No. Twenty-five minutes every morning. Before anything else.",
+    "who": "me"
+   },
+   {
+    "t": "Just twenty-five? Fine. I can do that.",
+    "who": "brain"
+   },
+   {
+    "t": "A small daily block beats one giant panic session.",
+    "who": "narrator"
+   },
+   {
+    "t": "Send this to someone who still hasn't opened their books.",
+    "who": "narrator"
+   }
+  ],
+  "title": "Me vs my brain during the holiday break",
+  "caption": "Me vs my brain during the holiday break 🎄 The fix: 25 minutes every morning, before anything else. Send this to someone who still hasn't opened their books. #studytips #howtofocus #stopprocrastinating #adhd #relatable",
+  "first_comment": "Comment 1 if you haven't opened your books yet 👇 Follow for the next me vs my brain"
+ },
+ {
+  "id": 39,
+  "style": "countdown",
+  "label": "RANKED",
+  "cover": [
+   "New Year",
+   "focus goals,",
+   "ranked"
+  ],
+  "accent": "ranked",
+  "lines": [
+   "New Year focus goals, ranked from worst to best.",
+   {
+    "t": "Number five. Be more productive. Too vague. You can't even tell if you did it.",
+    "rank": 5,
+    "rule": "Be more productive"
+   },
+   {
+    "t": "Number four. Wake up at 5 AM every day. A huge change overnight. One late night and it's gone.",
+    "rank": 4,
+    "rule": "5 AM every day"
+   },
+   {
+    "t": "Number three. Study six hours a day. Sounds great. Feels impossible by day three.",
+    "rank": 3,
+    "rule": "6 hours a day"
+   },
+   {
+    "t": "Number two. One twenty-five minute focus block every weekday. Small enough to actually do.",
+    "rank": 2,
+    "rule": "25 min every weekday"
+   },
+   {
+    "t": "And number one. The same block, with your phone in another room. Out of sight, out of mind.",
+    "rank": 1,
+    "rule": "25 min, phone away"
+   },
+   "The full method is in The Focus Blueprint. Search The Focus Blueprint on Whop."
+  ],
+  "title": "New Year focus goals, ranked",
+  "caption": "New Year focus goals, ranked 🎯 Which one is yours? Comment the number 👇 Save this and start #1 in January. Full system: Search 'The Focus Blueprint' on Whop #newyeargoals #howtofocus #studytips #adhd #stopprocrastinating",
+  "first_comment": "The phone-in-another-room focus block and the full system are in The Focus Blueprint 👉 whop.com/johnny-digital/the-focus-blueprint-3d"
+ },
+ {
+  "id": 40,
+  "style": "quiz",
+  "label": "FOCUS QUIZ #6",
+  "cover": [
+   "Habit quiz:",
+   "can you get",
+   "3/3?"
+  ],
+  "accent": "3/3",
+  "lines": [
+   "Focus quiz, part six. New Year habit edition. Keep score.",
+   {
+    "t": "Question one. It takes exactly twenty-one days to form a new habit. True or false?",
+    "q": "It takes exactly 21 days to form a new habit."
+   },
+   {
+    "pause": 3,
+    "countdown": true
+   },
+   {
+    "t": "False. In one well-known study, it took about sixty-six days for the typical person, and the range was huge.",
+    "reveal": "FALSE"
+   },
+   {
+    "t": "Question two. Missing one day ruins a new habit. True or false?",
+    "q": "Missing one day ruins a new habit."
+   },
+   {
+    "pause": 3,
+    "countdown": true
+   },
+   {
+    "t": "False. In that same study, missing a single day didn't really hurt progress.",
+    "reveal": "FALSE"
+   },
+   {
+    "t": "Question three. Deciding exactly when and where you'll do something makes you more likely to do it. True or false?",
+    "q": "Deciding when and where you'll do it makes you more likely to do it."
+   },
+   {
+    "pause": 3,
+    "countdown": true
+   },
+   {
+    "t": "True. Psychologists call it an if-then plan. After breakfast, I study for twenty-five minutes.",
+    "reveal": "TRUE"
+   },
+   "How many did you get? Comment your score out of three."
+  ],
+  "title": "Focus quiz part 6: New Year habit edition",
+  "caption": "Focus quiz part 6: New Year habit edition 🧠 Did #1 fool you? Comment your score /3 👇 Send it to a friend before they set their goals. #focusquiz #newyeargoals #habits #adhd #howtofocus",
+  "first_comment": "Be honest, what was your score? 👇 Follow for part 7"
+ },
+ {
+  "id": 41,
+  "style": "notes",
+  "label": "NOTES",
+  "cover": [
+   "Too many goals?",
+   "Use ONE",
+   "sticky note"
+  ],
+  "accent": "ONE",
+  "heading": "One sticky note rule",
+  "lines": [
+   "The one sticky note rule.",
+   "Write ONE task on a sticky note.",
+   "Stick it where you can't miss it.",
+   "Do only that task until it's done.",
+   "Then throw it away and write the next one.",
+   "Why it works: one visible task means nothing left to decide.",
+   "Save this. Full system: search The Focus Blueprint on Whop."
+  ],
+  "title": "The one-sticky-note rule",
+  "caption": "Too many goals for the new year? Try the one-sticky-note rule 📝 One task, one note, nothing else until it's done. Save this for January. Full system: Search 'The Focus Blueprint' on Whop #howtofocus #adhd #stopprocrastinating #productivity #newyeargoals",
+  "first_comment": "The one-sticky-note rule and the full system are in The Focus Blueprint 👉 whop.com/johnny-digital/the-focus-blueprint-3d"
+ },
+ {
+  "id": 42,
+  "label": "NEW YEAR",
+  "cover": [
+   "Don't change",
+   "EVERYTHING",
+   "on January 1st"
+  ],
+  "accent": "EVERYTHING",
+  "lines": [
+   "Don't try to change everything on January first.",
+   "Pick one habit. Just one.",
+   "Make it tiny. Two minutes, not two hours.",
+   "Attach it to something you already do.",
+   "After my morning coffee, I open my notes.",
+   "Do it every day, even badly.",
+   "Grow it once it feels automatic.",
+   "Save this for tomorrow, and follow for more small focus habits."
+  ],
+  "title": "Don't change everything on January 1st",
+  "caption": "Don't change everything on January 1st 🎆 Pick one tiny habit and attach it to something you already do. Save this for tomorrow and send it to someone making 10 resolutions. #newyearsresolution #howtofocus #habits #adhd #productivity",
+  "first_comment": "What's your ONE habit for 2027? Comment it 👇 Follow for more focus tips in 2027"
  }
 ]

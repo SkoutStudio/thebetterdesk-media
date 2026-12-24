@@ -22,3 +22,4 @@ Draft examples of every style: tools/draft_posts.json.
 
 ## Known limits
 - Metricool stopped publishing after 20 posts in Nov 2026 ("You have reached your Metricool account limit": 16 TikTok + 4 YouTube published, 10 TikTok posts Nov 18-28 failed). The count includes the YouTube posts of the same brand. Before scheduling, run getScheduledPosts over the PAST month too and check for status ERROR.
+- Dec 2026: TikTok photo carousels C12 and C13 failed with "Auto publish failed. The request parameter type is incorrect. (40002)" although their files and settings matched carousels that published. Check carousel status after each run; if it keeps happening, swap carousels for videos.
