@@ -1,6 +1,7 @@
 """Styled video templates for @thebetterdesk.
 Styles: test (find-the-odd-one grid + countdown), dialogue (me vs my brain chat),
-notes (typed note on paper), quiz (true/false + countdown), countdown (ranked list).
+notes (typed note on paper), quiz (true/false + countdown), countdown (ranked list),
+slides (voiced carousel: existing slides/<deck>_slideNN.jpg shown with zoom + crossfade).
 Usage: python3 make_audio2.py <ids> && python3 render2.py <ids>"""
 import json, subprocess, sys, math
 from PIL import Image, ImageDraw, ImageFont
@@ -238,7 +239,37 @@ def scene_countdown(s, tl, ch, t, dur, bg, cover=False):
     progress(img, t, dur)
     return img
 
-SCENES = {"test": scene_test, "dialogue": scene_dialogue, "notes": scene_notes, "quiz": scene_quiz, "countdown": scene_countdown}
+
+# ---------------- SLIDES: voiced carousel (carousel slides as a video) ----------------
+_SLIDE_CACHE = {}
+def _slide(deck, n):
+    key = (deck, n)
+    if key not in _SLIDE_CACHE:
+        _SLIDE_CACHE[key] = Image.open(f"{base}/thebetterdesk-media/slides/{deck}_slide{n:02d}.jpg").convert("RGB").resize((W, H))
+        im = _SLIDE_CACHE[key]  # hide "swipe ->" and "n/8" counters: they make no sense in a video
+        import numpy as np
+        a = np.asarray(im).astype(np.float32); y0, y1 = 1410, 1620
+        k = np.linspace(0, 1, y1 - y0)[:, None, None]
+        a[y0:y1] = a[y0][None] * (1 - k) + a[y1][None] * k
+        im = Image.fromarray(a.astype(np.uint8)); _SLIDE_CACHE[key] = im
+    return _SLIDE_CACHE[key]
+
+def scene_slides(s, tl, ch, t, dur, bg, cover=False):
+    """Needs "deck": "C14" and lines with "slide": n (1-based). Slow zoom + 0.25 s crossfade between slides."""
+    if cover: return _slide(s["deck"], 1).copy().convert("RGBA")
+    shown = [it for it in tl if "slide" in it and it["start"] <= t] or [tl[0]]
+    cur = shown[-1]; n = cur.get("slide", 1)
+    z = 1 + 0.04 * ease((t - cur["start"]) / 4)
+    im = _slide(s["deck"], n); w2, h2 = int(W * z), int(H * z)
+    im = im.resize((w2, h2)).crop(((w2 - W) // 2, (h2 - H) // 2, (w2 - W) // 2 + W, (h2 - H) // 2 + H))
+    fade = (t - cur["start"]) / 0.25
+    if len(shown) > 1 and fade < 1:
+        prev = _slide(s["deck"], shown[-2].get("slide", 1))
+        im = Image.blend(prev, im, max(0, fade))
+    img = im.convert("RGBA"); progress(img, t, dur)
+    return img
+
+SCENES = {"slides": scene_slides, "test": scene_test, "dialogue": scene_dialogue, "notes": scene_notes, "quiz": scene_quiz, "countdown": scene_countdown}
 
 def render(sid):
     s = next(x for x in json.load(open(f"{base}/scripts.json")) if x["id"] == sid)

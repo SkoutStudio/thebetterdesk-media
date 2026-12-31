@@ -17,9 +17,11 @@ Same workspace as above. Add `"style"` to a scripts.json entry, then `python3 ma
 - `notes` — typed note on paper; needs `"heading"`. First line = title, last line = CTA. Saves.
 - `quiz` — true/false: `{"t": question, "q": short text on card}`, `{"pause":3,"countdown":true}`, `{"t": answer, "reveal": "TRUE"|"FALSE"}`. Facts must be accurate. Comments ("your score /3").
 - `countdown` — ranked list #5→#1: items `{"t":…, "rank": n, "rule": short label}`. Good for soft-sell of The Focus Blueprint methods.
+- `slides` — voiced carousel: shows existing `slides/<deck>_slideNN.jpg` (needs `"deck": "C14"`; lines `{"t":…, "slide": n}`), slow zoom + crossfade, hides the swipe/page counters. Use it when TikTok photo carousels fail (40002).
 - no style → classic captions video (render.py).
 Draft examples of every style: tools/draft_posts.json.
 
 ## Known limits
 - Metricool stopped publishing after 20 posts in Nov 2026 ("You have reached your Metricool account limit": 16 TikTok + 4 YouTube published, 10 TikTok posts Nov 18-28 failed). The count includes the YouTube posts of the same brand. Before scheduling, run getScheduledPosts over the PAST month too and check for status ERROR.
 - Dec 2026: TikTok photo carousels C12 and C13 failed with "Auto publish failed. The request parameter type is incorrect. (40002)" although their files and settings matched carousels that published. Check carousel status after each run; if it keeps happening, swap carousels for videos.
+- Dec 26-31 2026: all posts failed again with the account limit (20 published per calendar month on the current Metricool plan). The unpublished week (38-42, C14) was reused in Jan 1-7 2027. At 1 post/day January will hit the limit around Jan 21 unless the plan is upgraded.

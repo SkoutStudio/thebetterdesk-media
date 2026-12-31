@@ -1523,5 +1523,147 @@
   "title": "Don't change everything on January 1st",
   "caption": "Don't change everything on January 1st 🎆 Pick one tiny habit and attach it to something you already do. Save this for tomorrow and send it to someone making 10 resolutions. #newyearsresolution #howtofocus #habits #adhd #productivity",
   "first_comment": "What's your ONE habit for 2027? Comment it 👇 Follow for more focus tips in 2027"
+ },
+ {
+  "id": 43,
+  "style": "test",
+  "label": "FOCUS TEST S2 #4",
+  "cover": [
+   "FINAL BOSS:",
+   "find the e",
+   "in 10 seconds"
+  ],
+  "accent": "e",
+  "grid": {
+   "base": "c",
+   "odd": "e",
+   "rows": 15,
+   "cols": 10,
+   "pos": [
+    12,
+    7
+   ]
+  },
+  "lines": [
+   "Focus test, part four. The final boss.",
+   "One e is hiding between the c's. Ten seconds. Go.",
+   {
+    "pause": 10,
+    "countdown": true
+   },
+   {
+    "t": "Right here. Did you find it?",
+    "reveal": true
+   },
+   "Comment your time. New series starts soon, so follow to get it."
+  ],
+  "title": "Focus test season 2, part 4: find the e (final boss)",
+  "caption": "Focus test part 4: the final boss 🔍 Can you find the e in 10 seconds? Comment your time 👇 Send it to the friend who always wins these. #focustest #brainteaser #attentionspan #adhd #howtofocus",
+  "first_comment": "What was your time? 👇 A new focus test series starts soon. Follow so you don't miss it 👀"
+ },
+ {
+  "id": 44,
+  "style": "dialogue",
+  "label": "ME vs MY BRAIN",
+  "cover": [
+   "Me vs my brain",
+   "on the first",
+   "Monday of 2027"
+  ],
+  "accent": "Monday",
+  "lines": [
+   {
+    "t": "New year, new me. Today I start everything.",
+    "who": "me"
+   },
+   {
+    "t": "Love it. Gym, reading, studying, waking up at five. All today.",
+    "who": "brain"
+   },
+   {
+    "t": "Yes! All of it.",
+    "who": "me"
+   },
+   {
+    "t": "It's ten a m. You're tired. You've done none of it.",
+    "who": "brain"
+   },
+   {
+    "t": "Okay. Maybe the new me starts next Monday.",
+    "who": "me"
+   },
+   {
+    "t": "Great idea. Let's scroll until then.",
+    "who": "brain"
+   },
+   {
+    "t": "No. One thing. Twenty-five minutes. Right now.",
+    "who": "me"
+   },
+   {
+    "t": "Just one thing? Fine. I can do that.",
+    "who": "brain"
+   },
+   {
+    "t": "Ten goals at once is a lot to start. One small habit is easy to start again tomorrow.",
+    "who": "narrator"
+   },
+   {
+    "t": "Send this to someone whose new me already quit.",
+    "who": "narrator"
+   }
+  ],
+  "title": "Me vs my brain on the first Monday of the year",
+  "caption": "Me vs my brain on the first Monday of 2027 😅 The fix: one thing, 25 minutes, right now. Send this to someone whose new year plan already broke. #newyearsresolution #howtofocus #adhd #relatable #stopprocrastinating",
+  "first_comment": "Comment 1 if your new me already quit 👇 Follow for the next me vs my brain"
+ },
+ {
+  "id": 45,
+  "style": "slides",
+  "deck": "C14",
+  "label": "BACK TO STUDYING",
+  "cover": [
+   "Back to",
+   "STUDYING",
+   "after the break"
+  ],
+  "accent": "STUDYING",
+  "lines": [
+   {
+    "t": "Back to studying after the break? Do these six things.",
+    "slide": 1
+   },
+   {
+    "t": "One. Lower the bar. Day one: twenty-five minutes.",
+    "slide": 2
+   },
+   {
+    "t": "Two. Start with the easiest task.",
+    "slide": 3
+   },
+   {
+    "t": "Three. Move your alarm back slowly, not three hours at once.",
+    "slide": 4
+   },
+   {
+    "t": "Four. Phone in another room.",
+    "slide": 5
+   },
+   {
+    "t": "Five. Write tomorrow's three tasks tonight.",
+    "slide": 6
+   },
+   {
+    "t": "Six. Expect a slow first week. Day three gets easier.",
+    "slide": 7
+   },
+   {
+    "t": "Which one will you try first? Save this, and follow for more.",
+    "slide": 8
+   }
+  ],
+  "title": "Back to studying after the break: 6 steps",
+  "caption": "How to get back to studying after the holidays 📚 6 steps for an easy restart. Save this for your first day back and send it to your study buddy. #studytips #howtostudy #howtofocus #adhd #stopprocrastinating",
+  "first_comment": "Which step will you try first? Comment the number 👇 Follow for daily study tips"
  }
 ]
